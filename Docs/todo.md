@@ -1,0 +1,11 @@
+
+- [x] Swagger 설치하여 API 문서화 될 수 있는 PoC 작성하기
+- [x] User Model부터 Controller까지  JWT로 Auth 개념자체가 될 수 있게 진행하기
+  - Laravel 센텀방식 토큰이 발급되는 방법,
+  - 발급된 이후 해당 토큰을 핸들링 하는 방법,
+  - 해당 토큰이 어디에 저장이 되는지. 
+  - 이를 통해 중복로그인 방지는 어디에서 할 수 있는지
+-[x] User register 하는 것
+- [x] register 하면 UserList 조회할 수 있는 게 작업하기
+- ACID 측 API 호출하여 DB업데이트 치는 것
+- ACID 측 데이터모델에 따른 ORM 작성하기
